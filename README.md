@@ -1,93 +1,93 @@
 # ReServe: Surplus Food Marketplace
 
-ReServe is a web-based Surplus Food Marketplace that connects consumers with restaurants, cafes, bakeries, caterers, and culinary MSMEs (Micro, Small, and Medium Enterprises) offering surplus food that remains safe and suitable for consumption.
+ReServe adalah platform marketplace berbasis web yang mempertemukan konsumen dengan restoran, kafe, bakery, katering, dan UMKM kuliner yang memiliki makanan surplus namun masih aman serta layak konsumsi.
 
 ---
 
-## A. About ReServe
+## A. Tentang ReServe
 
-### Background & Problem
-Food businesses routinely face unsold edible food at the end of daily operations due to demand fluctuations and batch preparation. Meanwhile, consumers look for affordable, good-quality meals. Without a structured channel, edible surplus food risks becoming avoidable food waste.
+### Latar Belakang Permasalahan
+Pelaku usaha makanan kerap menghadapi sisa makanan layak konsumsi pada akhir jam operasional harian akibat fluktuasi permintaan dan produksi per batch. Di sisi lain, konsumen membutuhkan pilihan makanan berkualitas dengan harga yang lebih terjangkau. Tanpa saluran distribusi yang terstruktur, makanan surplus tersebut berisiko terbuang menjadi limbah pangan (food waste).
 
-### Solution & Surplus Food Marketplace Concept
-ReServe provides a digital marketplace where verified culinary merchants list their daily surplus food through two clear selling models (**Surprise Bag** or **Individual Listing**), and consumers reserve, pay (simulated locally for this MVP), and pick up orders directly at the merchant's location.
+### Solusi & Konsep Surplus Food Marketplace
+ReServe menghadirkan marketplace digital tempat mitra kuliner terverifikasi menawarkan makanan surplus harian melalui dua model penjualan (**Surprise Bag** atau **Individual Listing**), sementara konsumen dapat memesan, melakukan simulasi pembayaran lokal, dan mengambil pesanan langsung di lokasi mitra.
 
-### Ecopreneurship & Greenpreneurship Identity
-ReServe combines economic, environmental, and social value through **Food Rescue**:
-- **Economic value:** Helps culinary partners recover revenue from unsold daily inventory rather than absorbing total loss.
-- **Consumer value:** Provides more affordable meal options with transparent pickup windows and food safety notes.
-- **Environmental & social value:** Encourages responsible food resource utilization and community participation through verified Food Rescue Impact tracking and a public Leaderboard.
+### Identitas Ecopreneurship / Greenpreneurship & Proposisi Nilai
+ReServe bukan sekadar marketplace diskon, melainkan bisnis digital beridentitas **ecopreneurship/greenpreneurship** yang menggabungkan manfaat ekonomi, lingkungan, dan sosial melalui aktivitas **Food Rescue**:
+- **Nilai ekonomi bagi mitra:** Membantu mitra memperoleh nilai ekonomi dari stok makanan harian yang tidak terjual daripada menanggung kerugian penuh.
+- **Nilai manfaat bagi konsumen:** Menyediakan pilihan makanan terjangkau dengan jadwal pengambilan, catatan alergi, dan batas konsumsi yang transparan.
+- **Nilai lingkungan & sosial:** Mendorong pemanfaatan sumber daya pangan secara bertanggung jawab serta partisipasi komunitas melalui **Food Rescue Impact** dan **Food Rescue Leaderboard**.
 
 ---
 
-## B. Application Features
+## B. Fitur Aplikasi
 
-### 1. Consumer (Customer)
-- Public registration, authentication, and account profile management.
-- Browse, search, and filter active food listings by keyword, food category, and selling model (`Surprise Bag` / `Individual Listing`).
-- View product details including price, remaining stock, pickup window (`WIB`), allergy notes, and recommended consumption limits.
-- Checkout with atomic stock validation and reservation.
-- Local payment simulation (`Simulasi Pembayaran Lokal`) and order cancellation before processing (automatically restoring stock).
-- View order history, immutable order snapshots, pickup code (`PKP-...`), and locally generated pickup QR Code.
-- Track personal Food Rescue count and view the public Food Rescue Impact & Leaderboard.
+### 1. Konsumen (Customer)
+- Registrasi akun publik, login, logout, dan pengelolaan profil akun.
+- Menjelajahi katalog makanan aktif, mencari dengan kata kunci, serta memfilter berdasarkan kategori makanan dan model penjualan (`Surprise Bag` / `Individual Listing`).
+- Melihat rincian penawaran: foto, harga, sisa stok, jam pengambilan (`WIB`), informasi alergi, dan batas konsumsi.
+- Melakukan checkout dengan validasi serta reservasi stok secara atomik.
+- Melakukan simulasi pembayaran lokal (`Simulasi Pembayaran Lokal`) serta membatalkan pesanan sebelum diproses oleh mitra (stok otomatis dikembalikan).
+- Melihat riwayat pesanan, snapshot data pesanan saat transaksi dibuat, kode pengambilan (`PKP-...`), dan QR Code pengambilan yang dibuat secara lokal.
+- Melihat catatan Food Rescue pribadi serta halaman publik Food Rescue Impact & Leaderboard.
 
-### 2. Merchant (Mitra)
-- Free merchant registration submission by customers, including optional supporting document upload.
-- Track survey and verification progress (`Menunggu Verifikasi`, `Dalam Proses Survei`, `Perlu Perbaikan`, `Disetujui`, `Ditolak`).
-- Manage business operational profile and store open/closed status.
-- Switch active selling model (`Surprise Bag` vs `Individual Listing`) with **H+1 effective date** enforcement (`Asia/Pontianak` timezone).
-- Create, edit, toggle, and delete listings with local image upload, price, stock, pickup hours, allergy info, and consumption limit.
-- Progress incoming orders (`Dibayar` -> `Diproses` -> `Siap Diambil`) and validate customer pickup codes (`Selesai`).
+### 2. Mitra (Merchant)
+- Pengajuan pendaftaran mitra gratis melalui akun konsumen, termasuk unggah dokumen pendukung opsional.
+- Memantau status survei dan verifikasi (`Menunggu Verifikasi`, `Dalam Proses Survei`, `Perlu Perbaikan`, `Disetujui`, `Ditolak`).
+- Mengelola profil operasional usaha serta status buka/tutup toko.
+- Mengajukan pergantian model penjualan aktif (`Surprise Bag` atau `Individual Listing`) yang berlaku pada **hari berikutnya (H+1)** sesuai zona waktu `Asia/Pontianak`.
+- Mengelola listing dan stok (tambah, ubah, aktif/nonaktif, hapus, serta unggah foto makanan lokal).
+- Memproses status pesanan (`Dibayar` -> `Diproses` -> `Siap Diambil`) dan memvalidasi kode pengambilan konsumen di lokasi hingga status menjadi `Selesai`.
 
 ### 3. Admin
-- Operational dashboard with pending merchant verification queue and real database counts.
-- Review merchant applications, schedule surveys, request revisions, approve (auto-creating `MerchantProfile` and upgrading user role to `merchant`), or reject.
-- Manage food categories (create, edit, activate/deactivate).
-- Monitor and activate/deactivate `Customer` and `Merchant` accounts (internal `Admin`/`Super Admin` accounts are restricted).
-- Monitor platform-wide orders and payment references.
+- Dashboard operasional dengan antrean pengajuan mitra yang menunggu verifikasi/survei dan ringkasan data nyata dari database.
+- Meninjau pengajuan calon mitra, menjadwalkan survei, meminta perbaikan, menolak, atau menyetujui (otomatis membuat `MerchantProfile` dan mengubah role pendaftar menjadi `merchant`).
+- Mengelola kategori makanan (tambah, ubah, aktif/nonaktif).
+- Memantau dan mengaktifkan/menonaktifkan akun `Konsumen` dan `Mitra` (akun internal `Admin`/`Super Admin` tidak dapat diubah oleh Admin).
+- Memantau seluruh pesanan dan referensi pembayaran di platform.
 
 ### 4. Super Admin
-- Platform governance dashboard displaying recent sensitive audit activity and system summary.
-- Create, update, and activate/deactivate `Admin` accounts (applying least-privilege separation).
-- Manage `system_settings` configuration.
-- Browse and filter the `audit_logs` trail of Admin and Super Admin actions.
+- Dashboard tata kelola platform yang menampilkan ringkasan sistem dan jejak audit aktivitas sensitif terbaru.
+- Membuat, mengubah, serta mengaktifkan/menonaktifkan akun `Admin` sesuai prinsip pemisahan kewenangan (least privilege).
+- Mengelola konfigurasi utama sistem pada tabel `system_settings`.
+- Menelusuri dan memfilter catatan `audit_logs` atas aktivitas sensitif Admin dan Super Admin.
 
-### 5. Core Marketplace Capabilities
-- **Surprise Bag:** Surplus food sold as a curated bundle where exact contents are packed by the merchant from daily surplus.
-- **Individual Listing:** Surplus food sold per item with explicit product name, photo, price, stock, allergy notes, and consumption window.
-- **Stock & Snapshot Integrity:** Concurrency-safe stock decrement (`lockForUpdate`) at checkout and full snapshot storage in `orders` and `order_items`.
-- **Pickup Validation:** Self-pickup verified via pickup code and SVG/DataURL QR Code generated locally with `qrcode`.
-- **Food Rescue Impact & Leaderboard:** Real-time metrics computed strictly from `completed` orders, ranked by completed order count (not money spent).
+### 5. Kapabilitas Inti Marketplace
+- **Surprise Bag:** Makanan surplus ditawarkan sebagai satu paket; isi spesifik tidak dijanjikan di awal dan dikemas mitra dari stok layak konsumsi yang tersedia.
+- **Individual Listing:** Makanan surplus ditawarkan per produk/satuan lengkap dengan nama menu, foto, harga, stok, informasi alergi, dan batas konsumsi.
+- **Keamanan Stok & Snapshot:** Pengurangan stok memakai transaksi database dan penguncian baris (`lockForUpdate`), serta seluruh rincian pesanan dan item disimpan sebagai snapshot pada `orders` dan `order_items`.
+- **Validasi Pickup:** Pengambilan langsung di lokasi mitra divalidasi menggunakan kode pengambilan dan QR Code lokal (`qrcode`).
+- **Food Rescue Impact & Leaderboard:** Angka dampak dan peringkat Leaderboard hanya menghitung pesanan berstatus `Selesai` (`completed`), diurutkan berdasarkan jumlah pesanan selesai (bukan nominal uang yang dibelanjakan).
 
 ---
 
 ## C. Technology Stack
 
-Versions below match [composer.json](composer.json) and [package.json](package.json) in this repository:
+Versi di bawah ini sesuai dengan [composer.json](composer.json) dan [package.json](package.json) pada repository ini:
 
-| Layer | Technology | Version / Constraint |
+| Lapisan | Teknologi | Versi / Constraint |
 |---|---|---|
 | **Backend Framework** | Laravel Framework | `^13.17` |
-| **Runtime Language** | PHP | `^8.3` (tested locally on PHP `8.3.36`) |
+| **Bahasa Runtime** | PHP | `^8.3` (diuji lokal pada PHP `8.3.36`) |
 | **Frontend Framework** | Vue 3 | `^3.5.46` (`@vitejs/plugin-vue ^6.0.11`) |
-| **Full-Stack Bridge** | Inertia.js | `inertiajs/inertia-laravel ^3.8`, `@inertiajs/vue3 ^3.11.0` |
+| **Penghubung Full-Stack** | Inertia.js | `inertiajs/inertia-laravel ^3.8`, `@inertiajs/vue3 ^3.11.0` |
 | **Styling** | Tailwind CSS | `^4.0.0` (`@tailwindcss/vite ^4.0.0`) |
-| **Local Database** | MySQL (Laragon) | `8.4` (`8.4.3` on Laragon) |
+| **Database Lokal** | MySQL (Laragon) | `8.4` (`8.4.3` pada Laragon) |
 | **Build Tool** | Vite | `^8.0.0` (`laravel-vite-plugin ^3.1`) |
 | **Named Routing** | Tightenco Ziggy | `^2.7` |
-| **QR Code Generation** | `qrcode` (npm) | `^1.5.4` |
-| **Testing** | PHPUnit | `^12.5.12` |
+| **Pembuatan QR Code** | `qrcode` (npm) | `^1.5.4` |
+| **Pengujian** | PHPUnit | `^12.5.12` |
 
 ---
 
-## D. Installation Guide (Windows + Laragon)
+## D. Panduan Instalasi (Windows + Laragon)
 
-This project is configured for **local development** on Windows using Laragon.
+Proyek ini disiapkan untuk **pengembangan lokal** di Windows menggunakan Laragon.
 
-### 1. Prerequisites
-Ensure the following tools are installed (included in Laragon or available in PATH):
-- **Laragon** with **MySQL 8.4**
-- **PHP 8.3+** (with `pdo_mysql`, `gd`, `mbstring`, `openssl`, `fileinfo`, `intl`, `zip`)
+### 1. Prasyarat Instalasi
+Pastikan komponen berikut tersedia di komputer lokal (sudah tercakup di Laragon atau tersedia di PATH):
+- **Laragon** dengan **MySQL 8.4**
+- **PHP 8.3+** (dengan ekstensi `pdo_mysql`, `gd`, `mbstring`, `openssl`, `fileinfo`, `intl`, `zip`)
 - **Composer 2.x**
 - **Node.js 22+ & npm 10+**
 - **Git**
@@ -98,17 +98,17 @@ git clone https://github.com/Sakiih/ReServe.git
 cd ReServe
 ```
 
-### 3. Install Composer Dependencies
+### 3. Install Dependensi Composer
 ```powershell
 composer install
 ```
 
-### 4. Configure `.env`
-Copy `.env.example` to `.env`:
+### 4. Konfigurasi `.env`
+Salin `.env.example` menjadi `.env`:
 ```powershell
 copy .env.example .env
 ```
-Verify the local database and timezone settings in `.env`:
+Pastikan konfigurasi database lokal dan zona waktu di `.env` sudah sesuai:
 ```env
 APP_NAME="ReServe"
 APP_LOCALE=id
@@ -128,80 +128,80 @@ DB_PASSWORD=
 php artisan key:generate
 ```
 
-### 6. Create MySQL Database `reserve`
-Start the **MySQL** service in Laragon, then create the local database:
+### 6. Membuat Database MySQL `reserve`
+Nyalakan service **MySQL** melalui Laragon, lalu buat database lokal:
 ```powershell
 mysql -u root -e "CREATE DATABASE IF NOT EXISTS reserve CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
 ```
 
-### 7. Run Migrations and Seeders
+### 7. Menjalankan Migrations dan Seeders
 ```powershell
 php artisan migrate --seed
 ```
-This creates all 12 migration tables and populates demo roles, food categories, sample merchant profiles, sample listings, and initial system settings via `DemoSeeder`.
+Perintah ini membuat seluruh 12 tabel migrasi dan mengisi akun demo, kategori makanan, profil mitra sampel, listing sampel, serta pengaturan sistem awal melalui `DemoSeeder`.
 
-### 8. Install npm Dependencies
+### 8. Install Dependensi npm
 ```powershell
 npm install
 ```
 
-### 9. Create Storage Symbolic Link
+### 9. Menyiapkan Storage Link
 ```powershell
 php artisan storage:link
 ```
 
-### 10. Run the Laravel Server
+### 10. Menjalankan Laravel Server
 ```powershell
 php artisan serve
 ```
 
-### 11. Run Vite (Development or Production Bundle)
-For hot-reload development in a second terminal:
+### 11. Menjalankan Vite
+Untuk mode pengembangan dengan hot reload pada terminal terpisah:
 ```powershell
 npm run dev
 ```
-Or build static frontend assets once:
+Atau untuk membangun aset produksi sekali jalan:
 ```powershell
 npm run build
 ```
 
-### 12. Open in Browser
-Visit [http://127.0.0.1:8000](http://127.0.0.1:8000).
+### 12. Membuka Aplikasi di Browser
+Buka [http://127.0.0.1:8000](http://127.0.0.1:8000) melalui browser.
 
 ---
 
-## E. Demo Credentials
+## E. Akun Demo Lokal
 
-Seeded by [DemoSeeder.php](database/seeders/DemoSeeder.php). All demo accounts use the password **`password`**:
+Seluruh akun demo berikut dibuat oleh [DemoSeeder.php](database/seeders/DemoSeeder.php) dan menggunakan kata sandi **`password`**:
 
-| Role | Email | Password | Notes |
+| Peran | Email | Kata Sandi | Keterangan |
 |---|---|---|---|
-| **Super Admin** | `superadmin@reserve.local` | `password` | Admin user management, system settings, audit logs |
-| **Admin** | `admin@reserve.local` | `password` | Merchant verification, categories, user status, order monitoring |
-| **Merchant (Surprise Bag)** | `mitra@reserve.local` | `password` | Toko Roti Kapuas (active `Surprise Bag` model) |
-| **Merchant (Individual Listing)** | `mitra2@reserve.local` | `password` | Dapur Khatulistiwa (active `Individual Listing` model) |
-| **Customer** | `konsumen@reserve.local` | `password` | Catalog checkout, simulated payment, pickup code/QR |
-| **Merchant Applicant (Customer)** | `calonmitra@reserve.local` | `password` | Customer account with 1 `Menunggu Verifikasi` application |
+| **Super Admin** | `superadmin@reserve.local` | `password` | Mengelola akun Admin, pengaturan sistem, dan audit log |
+| **Admin** | `admin@reserve.local` | `password` | Verifikasi pengajuan mitra, kategori, pengguna, pantau pesanan |
+| **Mitra (Surprise Bag)** | `mitra@reserve.local` | `password` | Toko Roti Kapuas (model aktif `Surprise Bag`) |
+| **Mitra (Individual Listing)** | `mitra2@reserve.local` | `password` | Dapur Khatulistiwa (model aktif `Individual Listing`) |
+| **Konsumen** | `konsumen@reserve.local` | `password` | Checkout katalog, simulasi pembayaran, kode & QR pickup |
+| **Calon Mitra (Konsumen)** | `calonmitra@reserve.local` | `password` | Akun konsumen dengan 1 pengajuan berstatus `Menunggu Verifikasi` |
 
-*(You can also click the quick-fill demo buttons directly on the `/login` page.)*
+*(Anda juga dapat mengklik tombol isi cepat akun demo yang tersedia langsung di halaman `/login`.)*
 
 ---
 
-## F. Testing & Build
+## F. Pengujian & Build
 
-Run the automated PHPUnit test suite (uses `:memory:` SQLite per [phpunit.xml](phpunit.xml) without touching your local MySQL data):
+Jalankan seluruh pengujian otomatis PHPUnit (menggunakan SQLite `:memory:` sesuai [phpunit.xml](phpunit.xml) tanpa mengganggu data MySQL lokal):
 ```powershell
 php artisan test
 ```
 
-Compile and verify the Vite + Vue 3 production bundle:
+Kompilasi dan verifikasi bundle produksi Vite + Vue 3:
 ```powershell
 npm run build
 ```
 
 ---
 
-## G. Project Structure
+## G. Struktur Proyek
 
 ```text
 ReServe/
@@ -214,44 +214,44 @@ ReServe/
 │   └── Services/               # OrderCheckoutService, SalesModelSwitchService, AuditLogger
 ├── database/
 │   ├── factories/              # UserFactory
-│   ├── migrations/             # 12 schema migrations for MySQL
+│   ├── migrations/             # 12 skema migrasi untuk MySQL
 │   └── seeders/                # DatabaseSeeder, DemoSeeder
 ├── docs/
-│   ├── IMAGE_CREDITS.md        # Photographer credits, source links, and Unsplash License records
-│   └── references/             # Visual reference image (reserve-landing-visual-reference.png)
+│   ├── IMAGE_CREDITS.md        # Kredit fotografer, tautan sumber, dan lisensi Unsplash
+│   └── references/             # Gambar referensi visual (reserve-landing-visual-reference.png)
 ├── public/
-│   └── images/food/            # 7 optimized local WebP food images
+│   └── images/food/            # 7 foto makanan WebP lokal yang telah dioptimasi
 ├── resources/
-│   ├── css/app.css             # Tailwind v4 theme tokens & accessibility rules
+│   ├── css/app.css             # Token tema Tailwind v4 & aturan aksesibilitas
 │   ├── js/
 │   │   ├── Components/         # ListingCard.vue, StatusBadge.vue
 │   │   ├── Layouts/            # PublicLayout.vue, AppLayout.vue
-│   │   └── Pages/              # Public, Auth, Profile, Customer, Merchant, Admin, SuperAdmin Vue pages
-│   └── views/app.blade.php     # Inertia root Blade template
-├── routes/web.php              # Web routes & role middleware groups
-├── tests/Feature/              # 6 feature test files (16 tests, 168 assertions)
-├── AGENTS.md                   # Project product context & engineering guidelines
-└── DESIGN.md                   # Visual direction, palette, typography, and asset rules
+│   │   └── Pages/              # Halaman Vue Public, Auth, Profile, Customer, Merchant, Admin, SuperAdmin
+│   └── views/app.blade.php     # Root Blade template untuk Inertia
+├── routes/web.php              # Definisi route web & proteksi middleware role
+├── tests/Feature/              # 6 berkas feature test (16 tes, 168 assertions)
+├── AGENTS.md                   # Konteks produk & panduan pengembangan proyek
+└── DESIGN.md                   # Arah visual, palet warna, tipografi, dan aturan aset
 ```
 
 ---
 
-## H. Business Rules
+## H. Aturan Bisnis
 
-1. **Two Selling Models:** Merchants offer surplus food either as a **Surprise Bag** (bundle contents decided by merchant at packing) or an **Individual Listing** (per-item listing with name, photo, price, stock, allergy notes, and consumption window).
-2. **One Active Model & H+1 Switching (`Asia/Pontianak`):** Each merchant has only one active selling model at a time. When a merchant requests a model change, the new model takes effect the next calendar day (`H+1`) in the `Asia/Pontianak` timezone, automatically deactivating listings from the previous model.
-3. **Immutable Order Snapshots:** Existing orders preserve snapshots of the selling model, merchant details, pickup window, product title, price, and safety notes from the moment of checkout.
-4. **Free Merchant Registration & Verification:** Merchant registration is free (no annual partnership fee), subject to Admin survey, selection, and eligibility verification before listings can go live.
-5. **Self-Pickup Only:** Consumers pick up orders directly at the merchant's location by presenting their pickup code or QR Code; delivery logistics are not part of the current concept.
-6. **Food Rescue Impact & Leaderboard:** Metrics count only orders with status `Selesai` (`completed`). Leaderboard rankings are based strictly on completed order count rather than total money spent, and no unvalidated food-weight (kg) or CO2 emission estimates are displayed.
-7. **Least Privilege Access Control:** Backend middleware and ownership checks enforce strict boundaries across `Customer`, `Merchant`, `Admin`, and `Super Admin`. Sensitive Admin and Super Admin actions are recorded in `audit_logs`.
+1. **Dua Model Penjualan:** Mitra menawarkan makanan surplus sebagai **Surprise Bag** (isi paket ditentukan mitra saat pengemasan) atau **Individual Listing** (penawaran satuan lengkap dengan nama, foto, harga, stok, info alergi, dan batas konsumsi).
+2. **Satu Model Aktif & Pergantian H+1 (`Asia/Pontianak`):** Setiap mitra hanya boleh mengaktifkan satu model penjualan pada satu waktu. Pengajuan pergantian model baru berlaku mulai **hari berikutnya (H+1)** sesuai zona waktu `Asia/Pontianak`, dan otomatis menonaktifkan listing dari model sebelumnya.
+3. **Snapshot Pesanan Tetap Utuh:** Pesanan yang sudah dibuat menyimpan snapshot model penjualan, identitas mitra, jadwal ambil, nama produk, harga, dan catatan keamanan pangan saat transaksi terjadi.
+4. **Pendaftaran Mitra Gratis & Verifikasi:** Pendaftaran calon mitra tidak dipungut biaya (tanpa Annual Partnership Fee), namun harus melalui survei, seleksi, dan verifikasi kelayakan oleh Admin sebelum dapat berjualan.
+5. **Pengambilan Langsung (Self-Pickup):** Konsumen mengambil pesanan langsung di lokasi mitra dengan menunjukkan kode atau QR Code pengambilan; platform saat ini tidak menyediakan layanan pengantaran.
+6. **Food Rescue Impact & Leaderboard:** Hanya menghitung pesanan berstatus `Selesai` (`completed`). Peringkat Leaderboard dihitung berdasarkan jumlah pesanan selesai terbanyak, bukan nominal uang yang dibelanjakan, serta tidak menampilkan estimasi kilogram makanan atau pengurangan emisi karbon tanpa metode pengukuran yang tervalidasi.
+7. **Prinsip Least Privilege:** Otorisasi divalidasi di backend untuk `Konsumen`, `Mitra`, `Admin`, dan `Super Admin`. Aktivitas sensitif Admin dan Super Admin dicatat dalam `audit_logs`.
 
 ---
 
-## I. Project Limitations & Documentation
+## I. Batasan Proyek & Dokumentasi Pendukung
 
-- **Local Payment Simulation:** Payments run through an internal **Local Payment Simulation (Demo)** flow (`sim_qris`, `sim_transfer`, `sim_ewallet`) with no external payment gateway integration.
-- **Local Development Scope:** Deployment, cloud hosting, domain setup, and CI/CD pipelines are intentionally outside the scope of this project; the application is designed to run locally via Laragon.
-- **Sample Data Transparency:** Seeded listings are flagged internally with `is_demo = true` and labeled `Sampel` in the UI so sample inventory is never disguised as real live merchant stock.
-- **Open Business Decisions:** Final transaction commission percentages, expired payment timeouts, uncollected order policies, and post-MVP features (ratings/reviews, vouchers, promotional placement) remain open for future business decisions as documented in [AGENTS.md](AGENTS.md).
-- **Visual & Image Documentation:** See [DESIGN.md](DESIGN.md) and [docs/IMAGE_CREDITS.md](docs/IMAGE_CREDITS.md).
+- **Simulasi Pembayaran Lokal:** Pembayaran saat ini menggunakan alur **Simulasi Pembayaran Lokal (Demo)** (`sim_qris`, `sim_transfer`, `sim_ewallet`) tanpa integrasi payment gateway eksternal.
+- **Khusus Pengembangan Lokal:** Deployment, hosting cloud, domain, dan konfigurasi server produksi berada di luar ruang lingkup proyek; aplikasi dijalankan secara lokal melalui Laragon.
+- **Transparansi Data Sampel:** Listing awal hasil seeder ditandai secara internal dengan `is_demo = true` dan berlabel `Sampel` di antarmuka agar tidak disamarkan sebagai stok mitra nyata.
+- **Keputusan Bisnis Terbuka:** Persentase serta mekanisme komisi transaksi, batas waktu pembayaran kedaluwarsa, aturan pesanan tidak diambil, dan fitur lanjutan (rating/ulasan, voucher, promotional placement) masih terbuka untuk pembahasan lanjutan sebagaimana tercatat dalam [AGENTS.md](AGENTS.md).
+- **Dokumentasi Visual & Sumber Gambar:** Lihat [DESIGN.md](DESIGN.md) dan [docs/IMAGE_CREDITS.md](docs/IMAGE_CREDITS.md).
